@@ -12,6 +12,8 @@ Mini Proyecto 2 de la Unidad 4 de Programación Web.
 
 Agenda con PHP, MySQL o MariaDB, PDO, HTML5 y CSS. Permite crear contactos con foto, buscarlos por nombre, apellido o teléfono, ver sus datos, editarlos y eliminarlos con confirmación.
 
+[Abrir la agenda publicada](https://agenda-contactos-jv.alwaysdata.net/agenda-unidad4/)
+
 ## Ejecución local
 
 1. Crea una base llamada `agenda_u4` e importa `database.sql`.
