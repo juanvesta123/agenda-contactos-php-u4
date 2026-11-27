@@ -1,0 +1,4 @@
+/config/db.local.php
+/archivos/*
+!/archivos/.htaccess
+!/archivos/.gitkeep
